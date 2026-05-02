@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Ankesh Ansh</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Your CSS (ALWAYS keep this last) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="top">
+<header>
+    <div class="nav">
+        <h2><a href="#top" class="home-link">Ankesh Ansh</a></h2>
+
+        <div class="nav-links">
+            <a href="#news">News</a>
+            <a href="#projects">Projects</a>
+        </div>
+    </div>
+</header>
+
+ <div class="container">
+    <section class="hero">
+    <div class="intro">
+        <h1>Hi, there! I'm Ankesh.</h1>
+         <p>
+            I study Electrical Engineering at IIT (BHU), but I spend most of my time thinking about machine learning—
+            especially language models, retrieval systems, and why things that work in notebooks don’t always work the same way in the real world.
+        </p>
+
+        <p>
+            I’ve explored this through internships and projects—building intent classifiers for large-scale conversations at Adobe,
+            working on solar panel fault detection at OnePV, and experimenting with RAG systems and fine-tuning methods along the way.
+            I enjoy figuring things out, breaking them, and then making them slightly better.
+        </p>
+
+        <p>
+            When I’m not doing that, I’m probably organizing something at the Astronomy Club or going down some random technical rabbit hole.
+        </p>
+
+        <p>
+            If you’d like to chat or collaborate, feel free to connect with me on 
+            <a href="https://in.linkedin.com/in/ankesh-ansh-5b47a1250" target="_blank">LinkedIn</a> 
+            or drop me an 
+            <a href="mailto:anshankesh273@gmail.com">email</a> 
+            or check out my 
+            <a href="assets/resume.pdf" target="_blank">resume</a>.
+        </p>
+    </div>
+
+    <img src="assets/profile.png" alt="profile">
+</section>
+
+<section id="news">
+    <h2>News</h2>
+
+    <ul class="news-list">
+        <li>
+            <span class="date">May 2025.</span>
+            Joined <a href="https://adobe.mdsr.live/">Adobe MDSR</a> as a Machine Learning Intern, working on large-scale conversational AI systems.
+        </li>
+
+        <li>
+            <span class="date">Dec 2024.</span>
+            Joined <a href="https://www.onepv.in/">OnePV</a> as an ML Intern, working on thermal image-based fault detection for solar panels.
+        </li>
+
+        <li>
+            <span class="date">2025.</span>
+            Ranked 9th among 800+ teams in the Convolve 2.0 Hackathon by IDFC Bank.
+        </li>
+
+        <li>
+            <span class="date">2024–25.</span>
+            Appointed Joint Secretary at <a href="https://www.astroiitbhu.co.in/">Astronomy Club, IIT BHU</a>, leading technical projects and collaborations.
+        </li>
+    </ul>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <ul class="projects-list">
+
+        <li>
+            <div class="project-title">
+                <a href="https://github.com/Ankeshansh/Hybrid-RAG-System-with-Reranking-and-LLM-Based-Evaluation.git" target="_blank">
+                    Hybrid RAG System with Reranking and LLM Evaluation
+                </a>
+            </div>
+            <div class="project-desc">
+                Built an end-to-end RAG pipeline combining dense retrieval and BM25, achieving Recall@5 of 1.0. 
+                Integrated cross-encoder reranking and query-aware context selection to improve MRR to 0.84. 
+                Developed a local LLaMA3-based pipeline and used LLM-as-a-judge for evaluating correctness and grounding.
+            </div>
+        </li>
+
+        <li>
+            <div class="project-title">
+                <a href="https://github.com/Ankeshansh/Custom-LoRA-vs-PEFT-LoRA-for-Text-Summarization.git" target="_blank">
+                    Comparative LoRA Fine-Tuning for Text Summarization
+                </a>
+            </div>
+            <div class="project-desc">
+                Implemented a custom LoRA module on T5-small and improved ROUGE scores over standard PEFT LoRA.
+            </div>
+        </li>
+
+        <li>
+            <div class="project-title">
+                <a href="https://github.com/Ankeshansh/Money-Mules-Detection.git" target="_blank">
+                    Money Mule Account Detection (Convolve 2.0)
+                </a>
+            </div>
+            <div class="project-desc">
+                Developed a fraud detection pipeline on a 100k+ banking dataset using feature engineering, PCA, and imbalance handling. 
+                Built an ensemble of XGBoost and deep learning models achieving 0.78 average precision.
+            </div>
+        </li>
+
+        <li>
+            <div class="project-title">
+                <a href="https://github.com/Ankeshansh/ReVision-Extension.git" target="_blank">
+                    ReVision: Visual Instruction Rewriting (Open Source Contribution)
+                </a>
+            </div>
+            <div class="project-desc">
+                Identified and fixed evaluation flaws causing label leakage and inconsistent metrics in a multimodal pipeline. 
+                Improved reliability by correcting inference logic and post-processing, significantly boosting evaluation scores.
+            </div>
+        </li>
+
+    </ul>
+</section>
+
+</div>
+
+<footer>
+    <div class="icons">
+        <a href="#top"><i class="fas fa-home"></i></a>
+        <a href="https://in.linkedin.com/in/ankesh-ansh-5b47a1250" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com/Ankeshansh" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="mailto:anshankesh273@gmail.com"><i class="fas fa-envelope"></i></a>
+    </div>
+    <p>© 2026 Ankesh Ansh</p>
+</footer>
+
+</body>
+</html>
